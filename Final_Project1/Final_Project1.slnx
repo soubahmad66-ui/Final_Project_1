@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DbContext_Project/DbContext_Project.csproj" />
+  <Project Path="Final_Project1/Final_Project1.csproj" />
+</Solution>
